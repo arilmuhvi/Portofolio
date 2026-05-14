@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>M. Aril Muhvi - Portfolio</title>
+    <meta name="description" content="Portfolio Profesional M. Aril Muhvi - Infrastructure Cabling Specialist">
+    
+    <!-- Ikon Favicon (Opsional) -->
+    <link rel="icon" type="image/png" href="https://www.gstatic.com/images/branding/product/1x/apps_script_64dp.png">
+
+    <style>
+        /* Menghilangkan margin dan padding default browser */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+            overflow: hidden;
+            background-color: #ffffff;
+        }
+
+        /* Membuat iframe memenuhi seluruh layar */
+        iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+            display: block;
+        }
+
+        /* Mencegah scroll double pada beberapa browser mobile */
+        #container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            right: 0;
+            overflow: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="container">
+        <!-- GANTI URL DI BAWAH INI DENGAN URL DEPLOY GOOGLE APPS SCRIPT ANDA -->
+        <iframe 
+            src="https://script.google.com/macros/s/AKfycbwInWZn_xM8sv3u5Yw4wGTxRlk-Huk_TJveQBggFeDW_QXKFCTij9n9ZUm-tFGMpin5Gw/exec" 
+            title="Portfolio M. Aril Muhvi"
+            allow="geolocation; microphone; camera; midi; vr; accelerometer; gyroscope; payment; ambient-light-sensor; encrypted-media; usb"
+            sandbox="allow-forms allow-scripts allow-same-origin allow-popups allow-modals"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <script>
+        // Memastikan judul halaman tetap sinkron (opsional)
+        window.addEventListener('message', function(event) {
+            if (event.data.title) {
+                document.title = event.data.title;
+            }
+        });
+    </script>
+</body>
+</html>
